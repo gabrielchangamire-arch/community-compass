@@ -1,55 +1,55 @@
 {
-  "generated_at": "2026-11-23T20:40:28Z",
+  "generated_at": "2026-11-30T21:43:56Z",
   "model": "distilbert-base-uncased-finetuned-sst-2-english",
   "threshold": 0.7,
   "items": [
     {
-      "title": "One-of-a-Kind Refuge to 200,000 Walrus Protected Forever in Alaska",
-      "blurb": "American conservationists have secured protections for a truly unique-in-the-world ecosystem along the state\u2019s Bering Sea coastline. Home to the largest concentrations of Pacific walrus found anywhere in North America, the barrier islands off the coast of the tiny northern villa\u2026",
+      "title": "Hotel Redevelopment Will Spare Iconic Power Plant on Niagara Falls from Decay",
+      "blurb": "A historic Niagara Falls power station is set to be spared from decay and turned into a luxury hotel with dramatic views of the falls just a few hundred yards away. It\u2019s the latest chapter in a delightful story of North America\u2019s industrial heritage sites finding new leases of l\u2026",
       "sourceLabel": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/one-of-a-kind-refuge-to-200000-walrus-protected-forever-in-alaska/",
-      "date": "2026-11-23",
+      "sourceUrl": "https://www.goodnewsnetwork.org/historic-niagara-falls-power-station-begins-transformation-into-stunning-hotel-and-gallery/",
+      "date": "2026-11-30",
+      "score": 0.9992
+    },
+    {
+      "title": "\u2018Rubik\u2019s Cube Molecule\u2019 Promises Shapeshifting Semiconductors for Biotechnology",
+      "blurb": "In a potential eureka moment, Canadian scientists have identified a molecule that is both good at conducting electricity and flexible enough to bend like natural tissues. The result is the makings of a next-generation semiconductor that can reorganize its shape\u2014hence the Rubik\u2019s\u2026",
+      "sourceLabel": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/rubiks-cube-molecule-puts-the-stretch-into-next-gen-semiconductors/",
+      "date": "2026-11-30",
       "score": 0.9991
     },
     {
-      "title": "First of 3 Consecutive Supermoons to Begin Tonight \u2013 Look to the East for the Beaver Moon",
-      "blurb": "The next 3 consecutive full moons will weigh in as supermoons\u2014and the first one is set to dazzle tonight and tomorrow. The Moon\u2019s brightest period will come at 9:40 a.m. US Eastern Time on Tuesday, but dark periods either side of this moment will still make for great viewing, wi\u2026",
+      "title": "London Cabbies Volunteer to Take Sick Children on Tour of the City\u2019s Christmas Lights",
+      "blurb": "London\u2019s Christmas lights become a magical escape for children in hospital London\u2019s Christmas Lights Become a Magical Escape for Sick Children Thanks to Volunteer Cabbies London Cabbies Volunteer to Take Sick Children on a Tour of the City\u2019s Christmas Lights For just a few hours\u2026",
       "sourceLabel": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/first-of-3-consecutive-supermoons-to-begin-tonight-look-to-the-east-for-the-beaver-moon/",
-      "date": "2026-11-23",
-      "score": 0.9986
+      "sourceUrl": "https://www.goodnewsnetwork.org/london-cabbies-volunteer-to-take-sick-children-on-tour-of-the-citys-christmas-lights/",
+      "date": "2026-11-30",
+      "score": 0.9979
     },
     {
-      "title": "How a T-Shirt Startup\u2019s Manifesto Got People Everywhere Rethinking Their Lives",
-      "blurb": "Just in time for the holidays, Good News Network has teamed up with Holstee on a curated collection of gifts that celebrate living well. Shop the collection. \u201cIf you\u2019re looking for the love of your life, stop. They\u2019ll be waiting for you when you start doing the things you love.\u201d\u2026",
+      "title": "Good News in History, November 30",
+      "blurb": "150 years ago today, the golden funerary \u201cMask of Agamemnon\u201d was pulled from the remains of a tomb on Mycenae by archeologist Heimlich Schliemann in one of the most famous archaeological finds in history, not least because a debate on the authenticity of the mask remained heated\u2026",
       "sourceLabel": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/how-a-t-shirt-startups-manifesto-got-people-everywhere-rethinking-their-lives/",
-      "date": "2026-11-23",
-      "score": 0.9985
+      "sourceUrl": "https://www.goodnewsnetwork.org/events061130/",
+      "date": "2026-11-30",
+      "score": 0.9958
     },
     {
-      "title": "Good News in History, November 23",
-      "blurb": "63 years ago today, the very first episode of Doctor Who was broadcast on the BBC. An Unearthly Child, starring William Hartnell, is set amid a power struggle between warring Stone Age factions who have lost the secret of making fire after the original \u201ccompanions\u201d Ian and Barba\u2026",
+      "title": "Iconic Tree Honored in Gingerbread Version of Hadrian\u2019s Wall Where Sycamore was Felled by Vandals",
+      "blurb": "An artsy 71-year-old spent weeks designing, baking, and constructing Hadrian\u2019s Wall out of gingerbread\u2014the exact sweet spot where generations have photographed an iconic sycamore tree. David Foster made the spiced cookie diorama for a competition held last weekend at the Gingerb\u2026",
       "sourceLabel": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/events061123/",
-      "date": "2026-11-23",
-      "score": 0.9982
+      "sourceUrl": "https://www.goodnewsnetwork.org/iconic-tree-honored-in-gingerbread-version-of-hadrians-wall-where-sycamore-was-felled-by-vandals/",
+      "date": "2026-11-29",
+      "score": 0.9926
     },
     {
-      "title": "Freddie Nole Waits at the Prison Gates So No One Walks Out Alone",
-      "blurb": "JoyDrops champions awards-eligible documentary shorts about joy, a counterweight to a category often dominated by tragedy. Good News Network has partnered with JoyDrops to spotlight these films and talk with the filmmakers behind them. \u201cBelieve me, it never gets old,\u201d Freddie No\u2026",
-      "sourceLabel": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/freddie-nole-waits-at-the-prison-gates-so-no-one-walks-out-alone/",
-      "date": "2026-11-23",
-      "score": 0.9968
-    },
-    {
-      "title": "Determined Volunteer Rescues Lost Toddler in the Desert: \u2018She may not be our child, but she could be\u2019",
-      "blurb": "An Arizona community is celebrating a local grandfather who found a missing toddler in the middle of the cold desert night. Honored by the sheriff\u2019s office as an outstanding citizen, Jay Stewart said he felt what everyone else who was searching felt, saying \u201cshe may not be our c\u2026",
-      "sourceLabel": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/determined-volunteer-rescues-lost-toddler-in-the-desert-she-may-not-be-our-child-but-she-could-be/",
-      "date": "2026-11-23",
-      "score": 0.9963
+      "title": "What We\u2019re Reading: Building a Walkable City From Scratch",
+      "blurb": "Welcome back to our weekly behind-the-scenes glimpse at what\u2019s getting our team talking. Tell us what you\u2019ve been reading at info@reasonstobecheerful.world and we just might feature it here. City of tomorrow At first glance, the sky seems to be the limit for Utah City, a new com\u2026",
+      "sourceLabel": "Reasons to be Cheerful",
+      "sourceUrl": "https://reasonstobecheerful.world/what-were-reading-walkable-utah-city/",
+      "date": "2026-11-25",
+      "score": 0.9961
     },
     {
       "title": "The City That Kicked Out Cars Before It Was Cool",
@@ -58,14 +58,6 @@
       "sourceUrl": "https://reasonstobecheerful.world/pontevedra-car-free-city/",
       "date": "2026-11-23",
       "score": 0.7061
-    },
-    {
-      "title": "World\u2019s First Museum Built in a Children\u2019s Hospital Fulfills Dying Boy\u2019s Wish For Playtime During Chemo",
-      "blurb": "While a little boy was fighting a deadly disease in the Children\u2019s Hospital of New Orleans he longed for a place to go get some fresh air or distraction from his woes. Before he died, he and his family started a foundation to raise money\u2014and five years later his wish was fulfill\u2026",
-      "sourceLabel": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/the-first-museum-built-in-a-childrens-hospital-fulfills-dying-boys-wish/",
-      "date": "2026-11-22",
-      "score": 0.9893
     },
     {
       "title": "Montreal Is Harnessing Soothing Ocean Sounds to Combat Traffic Noise",
@@ -82,22 +74,6 @@
       "sourceUrl": "https://reasonstobecheerful.world/what-were-reading-phone-bans-improving-test-scores/",
       "date": "2026-11-18",
       "score": 0.9945
-    },
-    {
-      "title": "The People Who Became Wildlife",
-      "blurb": "What might it be like to be a bird? Initially Helen Lawy thought being a kestrel would mean freedom. \u201cI love birds, and particularly kestrels \u2014 when they\u2019re hovering, they have an amazing overview of the landscape,\u201d she says. The kestrel\u2019s extraordinarily flexible neck and head\u2026",
-      "sourceLabel": "Reasons to be Cheerful",
-      "sourceUrl": "https://reasonstobecheerful.world/people-became-wildlife-river-tone/",
-      "date": "2026-11-17",
-      "score": 0.9998
-    },
-    {
-      "title": "Maui Is Becoming a Living Laboratory for Regenerative Tourism",
-      "blurb": "On August 8, 2023, fast-moving wildfires swept through several parts of West Maui. The town of Lahaina, which holds a deep place in Hawaiian history and once served as the capital of the Hawaiian Kingdom, suffered the greatest devastation: Most of its buildings were destroyed, a\u2026",
-      "sourceLabel": "Reasons to be Cheerful",
-      "sourceUrl": "https://reasonstobecheerful.world/maui-living-laboratory-regenerative-tourism/",
-      "date": "2026-11-13",
-      "score": 0.9881
     }
   ]
 }
