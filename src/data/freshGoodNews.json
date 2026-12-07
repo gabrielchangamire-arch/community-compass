@@ -1,79 +1,87 @@
 {
-  "generated_at": "2026-11-30T21:43:56Z",
+  "generated_at": "2026-12-07T22:12:27Z",
   "model": "distilbert-base-uncased-finetuned-sst-2-english",
   "threshold": 0.7,
   "items": [
     {
-      "title": "Hotel Redevelopment Will Spare Iconic Power Plant on Niagara Falls from Decay",
-      "blurb": "A historic Niagara Falls power station is set to be spared from decay and turned into a luxury hotel with dramatic views of the falls just a few hundred yards away. It\u2019s the latest chapter in a delightful story of North America\u2019s industrial heritage sites finding new leases of l\u2026",
-      "sourceLabel": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/historic-niagara-falls-power-station-begins-transformation-into-stunning-hotel-and-gallery/",
-      "date": "2026-11-30",
-      "score": 0.9992
+      "title": "The Spark: Dreaming Up Communal New Year\u2019s Resolutions",
+      "blurb": "Welcome back to The Spark, our monthly celebration of how people just like you are creating positive change, one meaningful step at a time. The Spark is generously supported by Laura Rice. Sign up to Reasons to be Cheerful\u2019s weekly newsletter here and you\u2019ll get The Spark in you\u2026",
+      "sourceLabel": "Reasons to be Cheerful",
+      "sourceUrl": "https://reasonstobecheerful.world/the-spark-communal-new-years-resolutions/",
+      "date": "2026-12-04",
+      "score": 0.9998
     },
     {
-      "title": "\u2018Rubik\u2019s Cube Molecule\u2019 Promises Shapeshifting Semiconductors for Biotechnology",
-      "blurb": "In a potential eureka moment, Canadian scientists have identified a molecule that is both good at conducting electricity and flexible enough to bend like natural tissues. The result is the makings of a next-generation semiconductor that can reorganize its shape\u2014hence the Rubik\u2019s\u2026",
+      "title": "How Seahorses Came Home to the Gulf of Naples",
+      "blurb": "Last July, a small team of researchers was out on a routine monitoring dive in the Gaiola Underwater Park Marine Protected Area (MPA) in the Gulf of Naples, Italy, when they saw something unexpected. According to Maurizio Simeone, director of the MPA, they were counting shoots a\u2026",
+      "sourceLabel": "Reasons to be Cheerful",
+      "sourceUrl": "https://reasonstobecheerful.world/how-seahorses-came-home-to-the-gulf-of-naples/",
+      "date": "2026-12-03",
+      "score": 0.9558
+    },
+    {
+      "title": "What We\u2019re Reading: An Access-Centered Rave",
+      "blurb": "Welcome back to our weekly behind-the-scenes glimpse at what\u2019s getting our team talking. Tell us what you\u2019ve been reading at info@reasonstobecheerful.world and we just might feature it here. Rave review Yewande Komolafe, a New York Times recipe developer and columnist, has had t\u2026",
+      "sourceLabel": "Reasons to be Cheerful",
+      "sourceUrl": "https://reasonstobecheerful.world/what-were-reading-access-centered-rave/",
+      "date": "2026-12-02",
+      "score": 0.9677
+    },
+    {
+      "title": "This Year, The Perfect Thanksgiving Film Features Two Icons, One Friendship and Endless Joy",
+      "blurb": "Thanksgiving is a time for gathering, giving thanks, and remembering that joy is possible even when life has been hard. Few films capture that spirit better than Mission: JOY. The documentary captures the unlikely, laughter-filled friendship between His Holiness the Dalai Lama a\u2026",
       "sourceLabel": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/rubiks-cube-molecule-puts-the-stretch-into-next-gen-semiconductors/",
-      "date": "2026-11-30",
+      "sourceUrl": "https://www.goodnewsnetwork.org/mission-joy-perfect-friendship-film-key-to-happiness/",
+      "date": "2026-11-26",
+      "score": 0.9998
+    },
+    {
+      "title": "Good News in History, November 26",
+      "blurb": "105 years ago today, Rued Langgaard\u2019s \u201cMusic of the Spheres\u201d (Sf\u00e6rernes Musik) premiered at Konzerthaus in Karlsruhe, Germany. Replicating a variety of outer spatial senses through the careful and considered multi-movement work, it includes several methods of orchestral composit\u2026",
+      "sourceLabel": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/events061125-2/",
+      "date": "2026-11-26",
       "score": 0.9991
     },
     {
-      "title": "London Cabbies Volunteer to Take Sick Children on Tour of the City\u2019s Christmas Lights",
-      "blurb": "London\u2019s Christmas lights become a magical escape for children in hospital London\u2019s Christmas Lights Become a Magical Escape for Sick Children Thanks to Volunteer Cabbies London Cabbies Volunteer to Take Sick Children on a Tour of the City\u2019s Christmas Lights For just a few hours\u2026",
+      "title": "Family Is Thankful Their Baby, Given Weeks to Live on Christmas Eve, Now Brain Cancer-Free",
+      "blurb": "An infant girl with weeks to live from aggressive brain cancer has made a full recovery after her case arrived at the desk of a hospital which had just finished a rigorous study on her form of cancer. The trial had run at St. Jude Children\u2019s Hospital\u2014one of 15 institutions that\u2026",
       "sourceLabel": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/london-cabbies-volunteer-to-take-sick-children-on-tour-of-the-citys-christmas-lights/",
-      "date": "2026-11-30",
-      "score": 0.9979
+      "sourceUrl": "https://www.goodnewsnetwork.org/girl-given-weeks-to-live-on-christmas-eve-makes-miracle-recovery-after-serendipitous-call-to-st-jude/",
+      "date": "2026-11-26",
+      "score": 0.9962
     },
     {
-      "title": "Good News in History, November 30",
-      "blurb": "150 years ago today, the golden funerary \u201cMask of Agamemnon\u201d was pulled from the remains of a tomb on Mycenae by archeologist Heimlich Schliemann in one of the most famous archaeological finds in history, not least because a debate on the authenticity of the mask remained heated\u2026",
+      "title": "Texans Work for Free on Farms That Aren\u2019t Theirs to Send Others\u2019 Kids to College",
+      "blurb": "Texas residents are farming land that isn\u2019t theirs for free in order to raise money to help send kids\u2014who also aren\u2019t theirs\u2014off to college. As true to the spirit of Thanksgiving as anything you\u2019ll read this week, the 15-year tradition has paid out $3 million in scholarships to\u2026",
       "sourceLabel": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/events061130/",
-      "date": "2026-11-30",
-      "score": 0.9958
+      "sourceUrl": "https://www.goodnewsnetwork.org/texans-work-for-free-on-farms-that-arent-theirs-to-send-others-kids-to-college/",
+      "date": "2026-11-26",
+      "score": 0.9822
     },
     {
-      "title": "Iconic Tree Honored in Gingerbread Version of Hadrian\u2019s Wall Where Sycamore was Felled by Vandals",
-      "blurb": "An artsy 71-year-old spent weeks designing, baking, and constructing Hadrian\u2019s Wall out of gingerbread\u2014the exact sweet spot where generations have photographed an iconic sycamore tree. David Foster made the spiced cookie diorama for a competition held last weekend at the Gingerb\u2026",
+      "title": "\u2018Autos for Love\u2019 Owners Delight in Giving Away Cars to Needy Neighbors",
+      "blurb": "Once a year, the owners of a Texas auto-repair shop would refurbish a donated car and then hand the keys to a member of their community in need. But thanks to their generosity and the generosity of others, they\u2019ve been able to turbocharge their giving, with multiple vehicles goi\u2026",
       "sourceLabel": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/iconic-tree-honored-in-gingerbread-version-of-hadrians-wall-where-sycamore-was-felled-by-vandals/",
-      "date": "2026-11-29",
-      "score": 0.9926
-    },
-    {
-      "title": "What We\u2019re Reading: Building a Walkable City From Scratch",
-      "blurb": "Welcome back to our weekly behind-the-scenes glimpse at what\u2019s getting our team talking. Tell us what you\u2019ve been reading at info@reasonstobecheerful.world and we just might feature it here. City of tomorrow At first glance, the sky seems to be the limit for Utah City, a new com\u2026",
-      "sourceLabel": "Reasons to be Cheerful",
-      "sourceUrl": "https://reasonstobecheerful.world/what-were-reading-walkable-utah-city/",
+      "sourceUrl": "https://www.goodnewsnetwork.org/texas-auto-shop-couple-is-hungry-to-keep-giving-cars-away-to-neighbors-in-need/",
       "date": "2026-11-25",
-      "score": 0.9961
+      "score": 0.9992
     },
     {
-      "title": "The City That Kicked Out Cars Before It Was Cool",
-      "blurb": "As a taxi driver, Juan Barbosa should in theory be one of the strongest opponents of a crackdown on cars. But, puffing on a cigarette beside his vehicle on a sultry August afternoon, the inhabitant of Pontevedra, Spain, admits that he finds himself in something of an existential\u2026",
-      "sourceLabel": "Reasons to be Cheerful",
-      "sourceUrl": "https://reasonstobecheerful.world/pontevedra-car-free-city/",
-      "date": "2026-11-23",
-      "score": 0.7061
+      "title": "Roman Glass Among the Silk Road Treasures Unearthed in Nomadic Noble\u2019s Tomb",
+      "blurb": "The legendary character of the Silk Road was in full focus recently in Mongolia, where excavations of a nomad\u2019s tomb unearthed objects all the way from Classical Rome. The tomb undoubtedly belonged to an elite individual from the Xiongnu people, a nomadic group that controlled l\u2026",
+      "sourceLabel": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/roman-glass-among-the-silk-road-treasures-unearthed-in-nomadic-nobles-tomb/",
+      "date": "2026-11-25",
+      "score": 0.991
     },
     {
-      "title": "Montreal Is Harnessing Soothing Ocean Sounds to Combat Traffic Noise",
-      "blurb": "Parc des Madelinots, a humble wedge of green space in the Verdun borough of Montreal, is not in the most tranquil of settings. The 6,500-square-foot pocket park sits beside a busy junction and is flanked on two sides by roads often filled with cars. For years, locals in the hist\u2026",
-      "sourceLabel": "Reasons to be Cheerful",
-      "sourceUrl": "https://reasonstobecheerful.world/montreal-harnessing-ocean-sounds-countering-traffic-noise/",
-      "date": "2026-11-20",
-      "score": 0.7502
-    },
-    {
-      "title": "What We\u2019re Reading: Phone Bans Are Improving Kids\u2019 Test Scores",
-      "blurb": "Welcome back to our weekly behind-the-scenes glimpse at what\u2019s getting our team talking. Tell us what you\u2019ve been reading at info@reasonstobecheerful.world and we just might feature it here. Get smart Over the last decade, the rise of smartphones across the U.S. has coincided wi\u2026",
-      "sourceLabel": "Reasons to be Cheerful",
-      "sourceUrl": "https://reasonstobecheerful.world/what-were-reading-phone-bans-improving-test-scores/",
-      "date": "2026-11-18",
-      "score": 0.9945
+      "title": "Land Returned to Native American Ownership 400 Years After the First Thanksgiving",
+      "blurb": "More than 400 years after the Pilgrims first explored the Cape Cod area, land belonging to Native Americans was returned to Indigenous ownership. On October 30, The Nature Conservancy gave roughly 126 acres of salt marsh and natural habitat in Eastham, Massachusetts to the Nativ\u2026",
+      "sourceLabel": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/land-returned-indigenous-care-first-encounter-beach/",
+      "date": "2026-11-25",
+      "score": 0.9478
     }
   ]
 }
