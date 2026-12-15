@@ -1,8 +1,24 @@
 {
-  "generated_at": "2026-12-07T22:12:27Z",
+  "generated_at": "2026-12-15T05:46:33Z",
   "model": "distilbert-base-uncased-finetuned-sst-2-english",
   "threshold": 0.7,
   "items": [
+    {
+      "title": "Why Teachers Are Bringing Food Into Classrooms",
+      "blurb": "Last year, when Samuel Hill was a junior in high school, he tried Quorn, a meat substitute made from fungus, for the first time. Ordinarily, the Chicago teenager says, he\u2019s not a mushroom fan. But cooked up in a vegetarian version of turkey tetrazzini, it impressed him. \u201cIt make\u2026",
+      "sourceLabel": "Reasons to be Cheerful",
+      "sourceUrl": "https://reasonstobecheerful.world/why-teachers-are-bringing-food-into-classrooms/",
+      "date": "2026-12-14",
+      "score": 0.9969
+    },
+    {
+      "title": "What We\u2019re Reading: Can We End Factory Farming?",
+      "blurb": "Welcome back to our weekly behind-the-scenes glimpse at what\u2019s getting our team talking. Tell us what you\u2019ve been reading at info@reasonstobecheerful.world and we just might feature it here. Free range If most Americans already find factory farming conditions unacceptable, what\u2026",
+      "sourceLabel": "Reasons to be Cheerful",
+      "sourceUrl": "https://reasonstobecheerful.world/what-were-reading-future-without-factory-farms/",
+      "date": "2026-12-09",
+      "score": 0.9485
+    },
     {
       "title": "The Spark: Dreaming Up Communal New Year\u2019s Resolutions",
       "blurb": "Welcome back to The Spark, our monthly celebration of how people just like you are creating positive change, one meaningful step at a time. The Spark is generously supported by Laura Rice. Sign up to Reasons to be Cheerful\u2019s weekly newsletter here and you\u2019ll get The Spark in you\u2026",
